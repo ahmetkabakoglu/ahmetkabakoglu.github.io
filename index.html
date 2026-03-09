@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmet Kabakoğlu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <div class="grid-layer" aria-hidden="true"></div>
+  <div class="grain-layer" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <main id="app" class="page-shell">
+    <section class="hub-card">
+      <div class="top-rail">
+        <span class="top-rail-line"></span>
+        <span class="top-orbit-dot" aria-hidden="true"></span>
+      </div>
+
+      <div class="content-wrap">
+        <header class="hero-block">
+          <h1 class="name">Ahmet<br />Kabakoğlu</h1>
+          <div class="role">FULL STACK DEVELOPER</div>
+          <p class="summary">
+            Modern web teknolojileriyle çalışan, detaylara önem veren bir geliştiriciyim.
+            Kullanıcı deneyimi güçlü, temiz ve anlaşılır projeler üretmeyi hedefliyorum. Tasarım ve yazılımı aynı çizgide buluşturmayı seviyorum.
+          </p>
+        </header>
+
+        <nav class="links-row" aria-label="Sosyal bağlantılar">
+          <a class="social-btn github" href="https://github.com/ahmetkabakoglu" target="_blank" rel="noreferrer" data-cursor-color="248,250,255">
+            <span class="icon-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.3-1.27-1.64-1.27-1.64-1.03-.7.08-.69.08-.69 1.14.08 1.73 1.16 1.73 1.16 1 .18 1.63 2.43 4.28 1.73.1-.74.4-1.25.72-1.54-2.56-.29-5.26-1.26-5.26-5.73 0-1.28.46-2.32 1.2-3.14-.12-.29-.52-1.47.12-3.06 0 0 .98-.31 3.2 1.2a11.3 11.3 0 0 1 5.82 0c2.22-1.51 3.2-1.2 3.2-1.2.64 1.59.24 2.77.12 3.06.75.82 1.2 1.86 1.2 3.14 0 4.48-2.71 5.43-5.3 5.72.42.36.8 1.05.8 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </span>
+            <span class="text-wrap"><strong>GitHub</strong><small>ahmetkabakoglu</small></span>
+          </a>
+
+          <a class="social-btn linkedin" href="https://linkedin.com/in/ahmetkabakoglu" target="_blank" data-cursor-color="10,102,194">
+            <span class="icon-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5A2.48 2.48 0 1 0 5 8.46 2.48 2.48 0 0 0 4.98 3.5ZM2.75 9.75h4.5v11.75h-4.5zm7.25 0h4.32v1.6h.06c.6-1.08 2.07-2.22 4.27-2.22 4.56 0 5.4 3 5.4 6.88v5.5h-4.5v-4.87c0-1.16-.02-2.66-1.62-2.66-1.63 0-1.88 1.27-1.88 2.58v4.95H10Z"/></svg>
+            </span>
+            <span class="text-wrap"><strong>LinkedIn</strong><small>ahmetkabakoglu</small></span>
+          </a>
+
+          <a class="social-btn instagram" href="https://instagram.com/kabakogluahmet" target="_blank" data-cursor-color="225,48,108">
+            <span class="icon-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2Zm10.15 1.65a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2.2A2.8 2.8 0 1 0 12 14.8 2.8 2.8 0 0 0 12 9.2Z"/></svg>
+            </span>
+            <span class="text-wrap"><strong>Instagram</strong><small>kabakogluahmet</small></span>
+          </a>
+
+          <a class="social-btn mail" href="mailto:ahmetkabakoglu11@gmail.com" data-cursor-color="34,197,94">
+            <span class="icon-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.75A2.75 2.75 0 0 1 5.75 3h12.5A2.75 2.75 0 0 1 21 5.75v12.5A2.75 2.75 0 0 1 18.25 21H5.75A2.75 2.75 0 0 1 3 18.25Zm2.2.38v.14l6.8 5.16 6.8-5.16v-.14a.55.55 0 0 0-.55-.55H5.75a.55.55 0 0 0-.55.55Zm13.6 2.9-5.98 4.54a1.35 1.35 0 0 1-1.64 0L5.2 9.03v9.22c0 .3.25.55.55.55h12.5c.3 0 .55-.25.55-.55Z"/></svg>
+            </span>
+            <span class="text-wrap"><strong>Mail</strong><small>ahmetkabakoglu11@gmail.com</small></span>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
